@@ -79,7 +79,7 @@ Deploy Stack simulates the core deployment pipeline of modern hosting platforms.
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/deploy-stack.git
+git clone https://github.com/Niks13110/Deploy-Stack
 cd deploy-stack
 
 # Install dependencies
